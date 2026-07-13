@@ -1,0 +1,42 @@
+1. Tags HTML utilizadas
+<header>
+<nav>
+<section>
+<article>
+<footer>
+<div>
+<img>
+<a>
+<ul>
+<li>
+<h1>
+<h2>
+<p>
+<form>
+<label>
+<input>
+<textarea>
+<button>
+
+2. Propriedades CSS utilizadas
+background-color
+font-family
+color
+text-align
+margin
+margin-bottom
+padding
+width
+border
+border-radius
+box-shadow
+transition
+transform
+
+3. Utilização de JavaScript
+Foi utilizado JavaScript para validar o formulário. 
+Foi criada uma função que apresenta uma mensagem quando o utilizador clica no botão "Ver Projeto".
+
+4. Componentes Bootstrap utilizados
+
+Navbar responsiva, Container, Grid (Row e Colunas), Cards, Botões, Formulário, Classes de espaçamento (mt-5, mb-3, p-4) e classes de alinhamento de texto.
